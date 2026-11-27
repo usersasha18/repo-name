@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7ff">
+  <title>studybuddy — учиться проще вместе</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="studybuddy — главная">
+      <span class="brand-mark" aria-hidden="true">s</span>
+      <span>studybuddy</span>
+    </a>
+    <nav class="main-nav" aria-label="Главное меню">
+      <a href="#home">Главная</a>
+      <a href="#subjects">Предметы</a>
+      <a href="#progress">Прогресс</a>
+    </nav>
+    <a class="button button-small" href="#subjects">Начать учиться <span aria-hidden="true">↗</span></a>
+    <a class="admin-link" href="admin.html">Панель</a>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> ТВОЙ ДРУЖЕЛЮБНЫЙ ПОМОЩНИК</p>
+        <h1 id="hero-title">Учиться<br>проще <span class="highlight">вместе.</span></h1>
+        <p class="hero-description">Разбирай школьные предметы в своём темпе и радуйся каждому новому открытию.</p>
+        <a class="button button-primary" href="#subjects">Начать учиться <span class="button-arrow" aria-hidden="true">→</span></a>
+        <div class="social-proof"><span class="avatar-stack" aria-hidden="true"><i>А</i><i>М</i><i>С</i></span><span>Учимся шаг за шагом</span></div>
+      </div>
+
+      <div class="hero-art" aria-label="Иллюстрация учебной карточки">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <span class="sparkle sparkle-one" aria-hidden="true">✦</span>
+        <span class="sparkle sparkle-two" aria-hidden="true">✳</span>
+        <div class="study-card">
+          <div class="study-card-top"><span class="subject-pill"><span class="subject-icon">π</span> МАТЕМАТИКА</span><span class="bookmark" aria-hidden="true">♡</span></div>
+          <div class="card-illustration" aria-hidden="true">
+            <div class="shape-circle"></div><div class="shape-triangle"></div><div class="shape-square"></div>
+            <span class="shape-label label-a">A</span><span class="shape-label label-b">B</span>
+          </div>
+          <p class="card-kicker">МАЛЕНЬКИЙ ШАГ</p>
+          <h2>Формы вокруг нас</h2>
+          <div class="card-footer"><span>Урок 03 <b>·</b> 5 минут</span><span class="play-button" aria-hidden="true">▶</span></div>
+        </div>
+        <div class="floating-note"><span class="note-check">✓</span><span><b>Отлично!</b><small>Ты на верном пути</small></span></div>
+        <div class="floating-star" aria-hidden="true">★</div>
+      </div>
+    </section>
+
+    <section class="features" id="subjects" aria-label="Возможности studybuddy">
+      <article class="feature-card feature-purple">
+        <div class="feature-icon" aria-hidden="true">✦</div>
+        <div><p class="feature-label">ТВОЙ ТЕМП</p><h2 data-card-heading="0">Изучай предметы</h2><p>Разбирайся в темах шаг за шагом.</p></div>
+        <span class="feature-arrow" aria-hidden="true">↗</span>
+      </article>
+      <article class="feature-card feature-yellow" id="progress">
+        <div class="feature-icon" aria-hidden="true">◎</div>
+        <div><p class="feature-label">ВСЁ ВАЖНОЕ</p><h2 data-card-heading="1">Повторяй важное</h2><p>Возвращайся к тому, что нужно закрепить.</p></div>
+        <span class="feature-arrow" aria-hidden="true">↗</span>
+      </article>
+      <article class="feature-card feature-mint">
+        <div class="feature-icon" aria-hidden="true">↗</div>
+        <div><p class="feature-label">ТВОИ УСПЕХИ</p><h2 data-card-heading="2">Отслеживай прогресс</h2><p>Замечай, как много уже получилось.</p></div>
+        <span class="feature-arrow" aria-hidden="true">↗</span>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,22 @@
+.admin-link { color: #6554f5; font-size: 12px; font-weight: 700; }
+.admin-link:hover { color: #5140df; }
+.admin-page { min-height: 100vh; }
+.admin-header { justify-content: space-between; }
+.admin-main { display: grid; min-height: calc(100vh - 88px); place-items: start center; padding: 38px 0 70px; }
+.admin-panel { width: min(100%, 620px); padding: 38px; border: 1px solid #efedf8; border-radius: 28px; background: #fff; box-shadow: 0 20px 60px #392a8b0d; }
+.admin-panel h1 { margin: 16px 0 8px; font-size: clamp(28px, 5vw, 38px); letter-spacing: -1.6px; }
+.admin-intro { margin: 0 0 18px; color: #77748a; font-size: 14px; line-height: 1.7; }
+.demo-warning { margin: 0 0 26px; padding: 12px 14px; border: 1px solid #ffe5a3; border-radius: 12px; background: #fff8df; color: #796128; font-size: 11px; line-height: 1.6; }
+.admin-form { display: grid; gap: 11px; }
+.admin-form[hidden] { display: none; }
+.admin-form label { margin-top: 7px; color: #4b465f; font-size: 12px; font-weight: 700; }
+.admin-form input { width: 100%; min-height: 47px; padding: 0 14px; border: 1px solid #e7e4f0; border-radius: 12px; outline: none; background: #fcfbff; color: #211b39; font: inherit; font-size: 13px; }
+.admin-form input:focus { border-color: #8b7fff; box-shadow: 0 0 0 3px #6554f51a; }
+.admin-form .button { min-height: 48px; margin-top: 9px; border: 0; cursor: pointer; font-family: inherit; }
+.admin-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 8px; }
+.admin-actions .button { margin-top: 0; }
+.form-message { min-height: 18px; margin: 3px 0 0; color: #6655cf; font-size: 11px; line-height: 1.6; }
+@media (max-width: 620px) {
+  .admin-main { min-height: calc(100vh - 70px); padding-top: 20px; }
+  .admin-panel { padding: 25px 20px; border-radius: 22px; }
+}

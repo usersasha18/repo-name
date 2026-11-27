@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7ff">
+  <title>Панель управления — studybuddy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+  <script src="admin.js" defer></script>
+</head>
+<body class="admin-page">
+  <header class="site-header admin-header">
+    <a class="brand" href="index.html" aria-label="studybuddy — главная"><span class="brand-mark" aria-hidden="true">s</span><span>studybuddy</span></a>
+    <a class="admin-link" href="index.html">← На главную</a>
+  </header>
+  <main class="admin-main">
+    <section class="admin-panel" aria-labelledby="admin-title">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> УЧЕБНЫЙ РЕЖИМ</p>
+      <h1 id="admin-title">Панель управления</h1>
+      <p class="admin-intro">Меняй заголовки карточек главной страницы.</p>
+      <p class="demo-warning">Демонстрационный вход для учебного проекта. Это не настоящая защита.</p>
+
+      <form id="login-form" class="admin-form">
+        <label for="demo-password">Демонстрационный пароль</label>
+        <input id="demo-password" name="password" type="password" autocomplete="current-password" required>
+        <button class="button button-primary" type="submit">Войти</button>
+        <p id="login-message" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+
+      <form id="editor-form" class="admin-form" hidden>
+        <label for="heading-1">Заголовок первой карточки</label>
+        <input id="heading-1" name="heading1" type="text" maxlength="60" required>
+        <label for="heading-2">Заголовок второй карточки</label>
+        <input id="heading-2" name="heading2" type="text" maxlength="60" required>
+        <label for="heading-3">Заголовок третьей карточки</label>
+        <input id="heading-3" name="heading3" type="text" maxlength="60" required>
+        <div class="admin-actions">
+          <button class="button button-primary" type="submit">Сохранить изменения</button>
+          <button class="button button-small" id="logout-button" type="button">Выйти</button>
+        </div>
+        <p id="save-message" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
